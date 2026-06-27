@@ -1,0 +1,2 @@
+8,kg,k,true
+97,kj,u,false
